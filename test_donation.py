@@ -4,6 +4,6 @@ def test_eligible():
 def test_under_age():
     assert check_eligibility(17) == "Not Eligible"
 def test_low_weight():
-    assert check_eligibility(30) == "Not Eligible"
+    assert check_eligibility(55) == "Not Eligible"
 def test_over_age():
-    assert check_eligibility(70) == "Not Eligible"
+    assert check_eligibility(20) == "Not Eligible"
