@@ -3,7 +3,8 @@ def check_eligibility(age,weight):
         return "Eligible"
     else:
         return "Not Eligible"
-age = int(input("Enter your age: "))
-weight = int(input("Enter your weight in kg: "))
-result = check_eligibility(age, weight)
+if __name__ == "__main__":
+    age = int(input("Enter your age: "))
+    weight = float(input("Enter your weight in kg: "))
+    result = check_eligibility(age, weight)
 print("eligibility:", result)
